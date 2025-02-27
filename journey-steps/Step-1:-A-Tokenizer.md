@@ -1,6 +1,6 @@
 
 [Repo Home](https://github.com/jthorp07/lang-design)<br>
-[Wiki Home](../Home)
+[Wiki Home](Home)
 
 # Step 1: A Tokenizer
 

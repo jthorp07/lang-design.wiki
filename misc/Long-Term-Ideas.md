@@ -1,6 +1,6 @@
 
 [Repo Home](https://github.com/jthorp07/lang-design)<br>
-[Wiki Home](../Home)
+[Wiki Home](Home)
 
 # Long Term Ideas
 
@@ -23,4 +23,4 @@ As a side effect, such a solution might even open the door to further potential 
 
 ***A fair warning should be attached to this idea:*** *Even though a pipeline may improve runtime performance, it would be incredibly difficult if posible at all to implement such a feature without introducing strong coupling between the individual components of the compiler. My first thoughts are that it should be possible to mitigate coupling by having each component stream its output to the next.*
 
-[Back to Wiki Home](../Home)
+[Back to Wiki Home](Home)

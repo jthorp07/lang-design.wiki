@@ -1,6 +1,6 @@
 
 [Repo Home](https://github.com/jthorp07/lang-design)<br>
-[Wiki Home](../Home)
+[Wiki Home](Home)
 
 # A Frustration, An Inspiration: Constant Sets
 
@@ -20,4 +20,4 @@ After looking at numerous resources on the Internet, I found [this](https://gith
 
 This may factor into a later decision to add better support for defining non-trivial compile time constants, or at least to include standard library versions of common data structures that may reasonably used to hold compile time constants.
 
-[Source in the Journey](../journey-steps/Step-1:-A-Tokenizer)
+[Source in the Journey](Step-1:-A-Tokenizer)
