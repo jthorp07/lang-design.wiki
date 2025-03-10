@@ -27,13 +27,9 @@ The Imperium Language is going to have a declarative context-free grammar. This 
 
 *Whitespace* : [\t\n\r ]
 
-<a id="delimiter">
-
-*Delimiter* : [\[\](){}<>"']
-
 <a id="symbol">
 
-*Symbol* : [!@#$%^&*+=/\\|?.,`~]
+*Symbol* : [!@#$%^&*+=/\\|?.,`~\[\](){}<>"']
 
 
 ## Grammar Primitives
