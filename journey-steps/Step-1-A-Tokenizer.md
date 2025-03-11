@@ -66,3 +66,18 @@ Tokenizer::tokenize(std::vector<Token>& tokens) {
     return 0;
 }
 ```
+
+## Changing Direction
+
+As I am working on the tokenizer, I am also working on establishing the grammar of the language. While doing this, I am realizing that my initial strategy for tokenizing is likely trying to do too much. Looking at a specific example, encountering the character '<' seems especially problematic with the initial strategy: That character could be an opening angle bracket delimiter or a boolean operator depending on the context. Such a decision is not something that I believe the tokenizer should be making, so I am going to refactor the token types to a more generic form and worry about establishing better types from context in a later stage.
+
+My first thoughts are to use similar types as the grammar primitives for the token types:
+```cpp
+enum TokenType {
+    CharSequence, // Contiguous alphanumeric characters & symbols
+    Whitespace, // Contiguous whitespace
+    Delimiter, // Any of <>(){}[],.;:" unless escaped with \ 
+    Number, // Contiguous digits 0-9
+}
+```
+Using a scheme like this, tokens can still be quickly extracted and more complicated logic can be deferred to a later phase such as the assembly of the AST or a new lexing phase.
