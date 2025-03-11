@@ -78,6 +78,7 @@ enum TokenType {
     Whitespace, // Contiguous whitespace
     Delimiter, // Any of <>(){}[],.;:" unless escaped with \ 
     Number, // Contiguous digits 0-9
+    Comment, // Any of line, block, or doxygen comment
 }
 ```
 Using a scheme like this, tokens can still be quickly extracted and more complicated logic can be deferred to a later phase such as the assembly of the AST or a new lexing phase.
