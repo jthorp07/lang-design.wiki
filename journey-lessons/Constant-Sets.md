@@ -21,3 +21,5 @@ After looking at numerous resources on the Internet, I found [this](https://gith
 This may factor into a later decision to add better support for defining non-trivial compile time constants, or at least to include standard library versions of common data structures that may reasonably used to hold compile time constants.
 
 [Source in the Journey](Step-1:-A-Tokenizer)
+
+## Edit: It was a skill issue, but I still want to make this more intuitive to do.
