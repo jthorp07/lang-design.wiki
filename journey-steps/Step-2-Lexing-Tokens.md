@@ -74,5 +74,12 @@ constexpr bool isReservedWord(const std::string_view& charSequence) {
 
 > [!NOTE]
 > This will not include operators as operators will require context-sensitive parsing. Operators will be parsed later in this step.
+
+Now that reserved words have been identified in the first stage of tokenization, the next stage will accept the initial list of tokens and assemble them into more complicated tokens that are dependent on the context of the tokens around them. I'm thinking the following logical units would make the most sense for this stage:
+
+- String, integer, and floating point literals
+- Operators
+- Token blocks based on delimiters
+
 <!-- Finite State Machine that iterates over tokens -->
 <!-- ParseTreeFactory -->
